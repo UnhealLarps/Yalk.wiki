@@ -42,12 +42,12 @@ Yalk's runtime map loader requires `manifest.json`, so include it in every map y
 
 # 4. Map building
 
-# Geometry and collision
+## Geometry and collision
 Use `StaticBody2D` nodes with `CollisionShape2D` children for solid floors, walls and platforms. Make sure the collision shape follows the visible geometry and that spawn markers are not inside walls, floors or other solid objects.
 
 For one-way platforms, configure the collision shape/body as one-way and test dropping through it with the in-game `S` key action. Test the map with an actual player character in game.
 
-# Spawn points
+## Spawn points
 Add a node named exactly `Spawns` somewhere below the map root. Its direct children must be `Node2D` nodes, `Marker2D` is a good choice.
 
 Please, name it like Spawn1, Spawn2, etc. Add enough spawn points for the maximum number of players in your manifest. If every point is already claimed, the game falls back to a small offset around one of the existing points, so overlapping spawn positions should still be avoided.
