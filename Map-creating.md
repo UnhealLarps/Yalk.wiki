@@ -60,7 +60,7 @@ The map loader supports reference markers for items that already exist in the Ya
 
 1. Add a Node2D (or a subclass such as Marker2D) at the desired item position.
 2. Give its node name Reference somewhere in the name, for example ReferenceBox.
-3. In the Inspector, add metadata `string` named id (lowercase) or ID and set it to the prefab identifier/path (example: items/trash_canidk), don't use `res://` or `.tscn`.
+3. In the Inspector, add metadata `string` named id (lowercase) or ID and set it to the prefab identifier/path (example: items/trash_canidk), don't use `res://` or `.tscn`. Also, all yalk prefabs located in `YalkSource/prefabs/`, so please also don't write path with `/prefabs/`. 
 4. The loader will instance the matching scene at the marker's transform.
 
 # 6. Create `manifest.json`
@@ -115,4 +115,4 @@ maps/ beside the game executable | External maps in a non-editor build.
 For a distributed build, create a maps directory beside the game executable and place the .pck files there, or install them into the game's user://maps/ directory.
 
 # Troubleshooting
-if map not appear in rotation, it mean that you dont make a map using right way.
+if map not appear in rotation, it mean that you dont make a map using right way. If you still not understand, [decompile](https://github.com/GDRETools/gdsdecomp) `res://maps/kebabka.pck` from yalk source code to see how i made it.
